@@ -1,0 +1,14 @@
+622903809	out/q08-oQ3.5
+622917494	out/q08-oQ3.5e
+622917612	out/q08-oQ3.5e-norefine
+1137564	out/q08-oQ3.5e-norefine.imatrix.npz
+3270	out/q08-oQ3.5e-norefine.imatrix.npz.json
+1137564	out/q08-oQ3.5e.imatrix.npz
+3270	out/q08-oQ3.5e.imatrix.npz.json
+777404433	out/q08-oQ5
+777418234	out/q08-oQ5e
+777418234	out/q08-oQ5e-norefine
+1137564	out/q08-oQ5e-norefine.imatrix.npz
+3270	out/q08-oQ5e-norefine.imatrix.npz.json
+1137564	out/q08-oQ5e.imatrix.npz
+3270	out/q08-oQ5e.imatrix.npz.json

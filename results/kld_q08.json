@@ -1,0 +1,52 @@
+{
+  "ref": "Qwen/Qwen3.5-0.8B",
+  "dataset": "wikitext-2-raw test (Salesforce/wikitext)",
+  "tokens": 2048,
+  "chunks": "8 x 256",
+  "metric": "mean KL(ref || quant) over tokens, full vocab",
+  "software": "oMLX v0.8.5, mlx[cuda13] 0.32.5, oqe_cuda CUDA refine port",
+  "results": {
+    "out/q08-oQ3.5": {
+      "mean_kld": 0.36410558223724365,
+      "median_kld": 0.2610628008842468,
+      "p99_kld": 2.428640842437744,
+      "top1_agree": 0.67919921875,
+      "tokens": 2048
+    },
+    "out/q08-oQ3.5e-norefine": {
+      "mean_kld": 0.22895336151123047,
+      "median_kld": 0.16499698162078857,
+      "p99_kld": 1.335480809211731,
+      "top1_agree": 0.73828125,
+      "tokens": 2048
+    },
+    "out/q08-oQ3.5e": {
+      "mean_kld": 0.16433408856391907,
+      "median_kld": 0.11328843235969543,
+      "p99_kld": 1.1577717065811157,
+      "top1_agree": 0.765625,
+      "tokens": 2048
+    },
+    "out/q08-oQ5": {
+      "mean_kld": 0.02494792640209198,
+      "median_kld": 0.01948627457022667,
+      "p99_kld": 0.1251751035451889,
+      "top1_agree": 0.90380859375,
+      "tokens": 2048
+    },
+    "out/q08-oQ5e-norefine": {
+      "mean_kld": 0.018650541082024574,
+      "median_kld": 0.014883358962833881,
+      "p99_kld": 0.09981977939605713,
+      "top1_agree": 0.90625,
+      "tokens": 2048
+    },
+    "out/q08-oQ5e": {
+      "mean_kld": 0.014041943475604057,
+      "median_kld": 0.011030188761651516,
+      "p99_kld": 0.06984961032867432,
+      "top1_agree": 0.91015625,
+      "tokens": 2048
+    }
+  }
+}

@@ -1,0 +1,136 @@
+omlx.scheduler: ChunkedKVCache patch: methods already present upstream, skipped: size
+[oqe_cuda] installed refine=cuda, lsq_refit=pure-MLX reference, device=Device(gpu, 0)
+omlx 0.8.5 mlx 0.32.5 | device: Device(gpu, 0) | metal: False
+omlx.oq: oQ5 progress 5.0%: Reading model config
+omlx.oq: oQ5 progress 8.0%: Indexing source weights
+omlx.oq: oQ5 streaming: 488 tensors in 1 shards
+omlx.oq: oQ5 progress 12.0%: Preparing quantization inputs
+omlx.oq: oQ5 progress 13.0%: Preparing oQe imatrix calibration
+omlx.oq: oQe imatrix: collecting 128 samples x 512 tokens from oqe_code_multilingual
+omlx.utils.model_loading: M5 sorted gather_qmm reroute installed (issue #2267)
+omlx.patches.mlx_lm_mtp.qwen35_model: Qwen3.5/3.6 MTP model patch applied (PR 990)
+omlx.patches.mlx_lm_mtp.nemotron_h_chain: nemotron_h MTP chain patch applied (depth-k drafting, sequential fused verify, replay-free rollback)
+omlx.patches.qwen35_verify_qmm: MTP verify qmm patch applied (rows 2..6 split-K, 7..8 sg8, 9..24 mma)
+omlx.utils.model_loading: Speculative backend selected for src/Qwen3.5-0.8B: Lightning MTP (model_type=qwen3_5, active)
+omlx.patches.mlx_vlm_mtp.qwen35_vlm_model: Patched mlx_vlm.models.qwen3_5.Model.sanitize for MTP
+omlx.patches.mlx_vlm_mtp.qwen35_moe_vlm_model: Patched mlx_vlm.models.qwen3_5_moe.Model.sanitize for MTP
+omlx.patches.mlx_vlm_inkling_compat: Inkling mlx-vlm compatibility patch applied
+omlx.utils.model_loading: mlx-vlm MTP sanitize patch applied for src/Qwen3.5-0.8B
+omlx.patches.mlx_vlm_mtp.qwen35_vlm_runtime: mlx-vlm Qwen3.5 (dense) runtime MTP patch applied
+omlx.utils.model_loading: mlx-vlm runtime MTP patch applied for src/Qwen3.5-0.8B
+omlx.patches.qwen35_gdn_prework: mlx-vlm Qwen3.5 GDN q/k normalization follows mlx-lm normalize_qk
+omlx.patches.mlx_vlm_mtp.qwen35_moe_vlm_runtime: mlx-vlm Qwen3.5-MoE runtime MTP patch applied
+omlx.patches.gemma4_verify_attention: gemma4 small-L verify attention patch applied (kernel + per-token)
+omlx.patches.mlx_vlm_mtp.gemma4_vlm_runtime: mlx-vlm Gemma 4 runtime MTP patch applied
+omlx.patches.mlx_vlm_mtp.inkling_vlm_runtime: mlx-vlm inkling runtime MTP patch applied
+omlx.patches.deepseek_v4: PoolingCache / BatchPoolingCache injected into mlx_lm.models.cache
+omlx.patches.deepseek_v4: PoolingCacheHandler + BatchPoolingCacheHandler registered
+omlx.patches.mlx_vlm_glm5_next_compat: GLM-5.3 mlx-vlm compatibility patch applied
+omlx.patches.mlx_vlm_mtp.glm5_next_vlm_runtime: mlx-vlm GLM-5.3 (glm5_next) runtime MTP patch applied
+omlx.oq: Built-in calibration: 2679 texts, 3471 KB (oqe_code_multilingual)
+omlx.oq: Calibration: 1024 samples x 512 tokens
+omlx.oq: oQe imatrix: adaptive max=1024, step=128, micro-batch=32 (available=140.0 GB, model=1.6 GB, remaining=138.4 GB, capture budget=768.0 MB)
+omlx.oq: oQ5 progress 13.2%: oQe imatrix 32/1024 samples (micro-batch 32, zero experts 0)
+omlx.oq: oQe imatrix: 32/1024 samples, zero experts=0, p05=0.0, expert_coverage=True, sufficient=False
+omlx.oq: oQ5 progress 13.3%: oQe imatrix 64/1024 samples (micro-batch 32, zero experts 0)
+omlx.oq: oQe imatrix: 64/1024 samples, zero experts=0, p05=0.0, expert_coverage=True, sufficient=False
+omlx.oq: oQ5 progress 13.5%: oQe imatrix 96/1024 samples (micro-batch 32, zero experts 0)
+omlx.oq: oQe imatrix: 96/1024 samples, zero experts=0, p05=0.0, expert_coverage=True, sufficient=False
+omlx.oq: oQ5 progress 13.6%: oQe imatrix 128/1024 samples (micro-batch 32, zero experts 0)
+omlx.oq: oQe imatrix: 128/1024 samples, zero experts=0, p05=0.0, expert_coverage=True, sufficient=True
+omlx.oq: oQe imatrix: wrote cache out/q08-oQ5e-norefine.imatrix.npz (194 entries)
+omlx.oq: oQ5 progress 18.0%: oQe imatrix calibration ready
+omlx.oq: oQ5: measuring layer sensitivity for streaming path
+omlx.patches.mlx_lm_mtp.nemotron_h_chain: nemotron_h MTP chain patch applied (depth-k drafting, sequential fused verify, replay-free rollback)
+omlx.utils.model_loading: Speculative backend selected for src/Qwen3.5-0.8B: Lightning MTP (model_type=qwen3_5, active)
+omlx.utils.model_loading: mlx-vlm MTP sanitize patch applied for src/Qwen3.5-0.8B
+omlx.utils.model_loading: mlx-vlm runtime MTP patch applied for src/Qwen3.5-0.8B
+omlx.oq: Built-in calibration: 600 texts, 726 KB (code_multilingual)
+omlx.oq: Calibration: 128 samples x 256 tokens
+omlx.oq: oQ5: layer sensitivity (descending): L0=0.0093, L2=0.0033, L1=0.0031, L3=0.0028, L23=0.0025, L15=0.0024, L7=0.0023, L4=0.0022, L5=0.0021, L6=0.0020, L11=0.0018, L14=0.0017, L19=0.0015, L8=0.0013, L10=0.0012, L16=0.0012, L13=0.0012, L9=0.0011, L12=0.0011, L22=0.0009, L17=0.0008, L20=0.0008, L18=0.0008, L21=0.0006
+omlx.oq: oQ5 progress 19.0%: Preparing quantization plan
+omlx.oq: Using mlx-vlm full sanitize chain for Model (preserves vision weights)
+omlx.oq: oQ5: discovered streaming sanitize plan, 488 output tensors
+omlx.oq: Non-quantizable modules (no to_quantized): language_model.model.layers.0.linear_attn.conv1d, language_model.model.layers.1.linear_attn.conv1d, language_model.model.layers.10.linear_attn.conv1d, language_model.model.layers.12.linear_attn.conv1d, language_model.model.layers.13.linear_attn.conv1d, language_model.model.layers.14.linear_attn.conv1d, language_model.model.layers.16.linear_attn.conv1d, language_model.model.layers.17.linear_attn.conv1d, language_model.model.layers.18.linear_attn.conv1d, language_model.model.layers.2.linear_attn.conv1d, language_model.model.layers.20.linear_attn.conv1d, language_model.model.layers.21.linear_attn.conv1d, language_model.model.layers.22.linear_attn.conv1d, language_model.model.layers.4.linear_attn.conv1d, language_model.model.layers.5.linear_attn.conv1d, language_model.model.layers.6.linear_attn.conv1d, language_model.model.layers.8.linear_attn.conv1d, language_model.model.layers.9.linear_attn.conv1d
+omlx.oq: oQ5: sensitivity applied (24 layers)
+omlx.oq:   plan detail: 8bit×9, 6bit×65 | routes: non_expert:6bit×65, non_expert:8bit×9 | top: L0=8b, L2=8b, L11=6b, L15=6b, L19=6b, L23=6b, L3=6b, L7=6b
+omlx.oq:   MTP head planned after the backbone: bits [5, 6, 8]
+omlx.oq: oQ5: quant plan -> 5.70 bpw with 77 boosts
+omlx.oq: oQ5 progress 20.0%: Starting tensor quantization
+omlx.oq: oQ5 progress 20.0%: Quantized 0% of tensor bytes
+omlx.oq: oQ5 progress 40.4%: Quantized 29% of tensor bytes
+omlx.oq: oQ5 progress 41.1%: Quantized 30% of tensor bytes; ETA 0:03
+omlx.oq: oQ5 progress 41.8%: Quantized 31% of tensor bytes; ETA 0:03
+omlx.oq: oQ5 progress 42.6%: Quantized 32% of tensor bytes; ETA 0:05
+omlx.oq: oQ5 progress 43.2%: Quantized 33% of tensor bytes; ETA 0:05
+omlx.oq: oQ5 progress 43.8%: Quantized 34% of tensor bytes; ETA 0:06
+omlx.oq: oQ5 progress 44.5%: Quantized 35% of tensor bytes; ETA 0:06
+omlx.oq: oQ5 progress 45.3%: Quantized 36% of tensor bytes; ETA 0:07
+omlx.oq: oQ5 progress 46.1%: Quantized 37% of tensor bytes; ETA 0:07
+omlx.oq: oQ5 progress 46.7%: Quantized 38% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 47.5%: Quantized 39% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 48.2%: Quantized 40% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 48.8%: Quantized 41% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 49.4%: Quantized 42% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 50.2%: Quantized 43% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 51.0%: Quantized 44% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 51.6%: Quantized 45% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 52.2%: Quantized 46% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 53.1%: Quantized 47% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 53.6%: Quantized 48% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 54.4%: Quantized 49% of tensor bytes; ETA 0:10
+omlx.oq: oQ5 progress 55.1%: Quantized 50% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 55.9%: Quantized 51% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 56.6%: Quantized 52% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 57.1%: Quantized 53% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 57.8%: Quantized 54% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 58.6%: Quantized 55% of tensor bytes; ETA 0:09
+omlx.oq: oQ5 progress 59.5%: Quantized 56% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 60.0%: Quantized 57% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 60.8%: Quantized 58% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 61.5%: Quantized 59% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 62.1%: Quantized 60% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 62.7%: Quantized 61% of tensor bytes; ETA 0:08
+omlx.oq: oQ5 progress 63.5%: Quantized 62% of tensor bytes; ETA 0:07
+omlx.oq: oQ5 progress 64.3%: Quantized 63% of tensor bytes; ETA 0:07
+omlx.oq: oQ5 progress 64.9%: Quantized 64% of tensor bytes; ETA 0:07
+omlx.oq: oQ5 progress 65.5%: Quantized 65% of tensor bytes; ETA 0:07
+omlx.oq: oQ5 progress 66.4%: Quantized 66% of tensor bytes; ETA 0:07
+omlx.oq: oQ5 progress 67.0%: Quantized 67% of tensor bytes; ETA 0:06
+omlx.oq: oQ5 progress 67.8%: Quantized 68% of tensor bytes; ETA 0:06
+omlx.oq: oQ5 progress 68.3%: Quantized 69% of tensor bytes; ETA 0:06
+omlx.oq: oQ5 progress 69.0%: Quantized 70% of tensor bytes; ETA 0:06
+omlx.oq: oQ5 progress 69.8%: Quantized 71% of tensor bytes; ETA 0:06
+omlx.oq: oQ5 progress 70.7%: Quantized 72% of tensor bytes; ETA 0:05
+omlx.oq: oQ5 progress 71.3%: Quantized 73% of tensor bytes; ETA 0:05
+omlx.oq: oQ5 progress 71.9%: Quantized 74% of tensor bytes; ETA 0:05
+omlx.oq: oQ5 progress 72.6%: Quantized 75% of tensor bytes; ETA 0:05
+omlx.oq: oQ5 progress 73.3%: Quantized 76% of tensor bytes; ETA 0:04
+omlx.oq: oQ5 progress 74.2%: Quantized 77% of tensor bytes; ETA 0:04
+omlx.oq: oQ5 progress 74.8%: Quantized 78% of tensor bytes; ETA 0:04
+omlx.oq: oQ5 progress 75.4%: Quantized 79% of tensor bytes; ETA 0:04
+omlx.oq: oQ5 progress 76.3%: Quantized 80% of tensor bytes; ETA 0:04
+omlx.oq: oQ5 progress 76.8%: Quantized 81% of tensor bytes; ETA 0:03
+omlx.oq: oQ5 progress 77.5%: Quantized 82% of tensor bytes; ETA 0:03
+omlx.oq: oQ5 progress 78.3%: Quantized 83% of tensor bytes; ETA 0:03
+omlx.oq: oQ5 progress 79.1%: Quantized 84% of tensor bytes; ETA 0:03
+omlx.oq: oQ5 progress 79.7%: Quantized 85% of tensor bytes; ETA 0:03
+omlx.oq: oQ5 progress 80.3%: Quantized 86% of tensor bytes; ETA 0:02
+omlx.oq: oQ5 progress 80.9%: Quantized 87% of tensor bytes; ETA 0:02
+omlx.oq: oQ5 progress 81.6%: Quantized 88% of tensor bytes; ETA 0:02
+omlx.oq: oQ5 progress 82.4%: Quantized 89% of tensor bytes; ETA 0:02
+omlx.oq: oQ5 progress 83.1%: Quantized 90% of tensor bytes; ETA 0:01
+omlx.oq: oQ5 progress 83.7%: Quantized 91% of tensor bytes; ETA 0:01
+omlx.oq: oQ5 progress 84.5%: Quantized 92% of tensor bytes; ETA 0:01
+omlx.oq: oQ5 progress 85.2%: Quantized 93% of tensor bytes; ETA 0:01
+omlx.oq: oQ5 progress 86.0%: Quantized 94% of tensor bytes; ETA 0:01
+omlx.oq: oQ5 progress 86.5%: Quantized 95% of tensor bytes; ETA 0:00
+omlx.oq: oQ5 progress 87.9%: Quantized 96% of tensor bytes; ETA 0:00
+omlx.oq: oQ5 progress 88.1%: Quantized 97% of tensor bytes; ETA 0:00
+omlx.oq: oQ5 progress 88.8%: Quantized 98% of tensor bytes; ETA 0:00
+omlx.oq: oQ5 progress 89.4%: Quantized 99% of tensor bytes; ETA 0:00
+[oqe_cuda] refine step disabled for A/B
+omlx.oq: oQ5 progress 92.0%: Writing model metadata
+omlx.oq: oQ5 progress 100.0%: Quantized model saved
+omlx.oq: oQ5 streaming: completed -> out/q08-oQ5e-norefine (1 shards)
+DONE out/q08-oQ5e-norefine 126.7 s

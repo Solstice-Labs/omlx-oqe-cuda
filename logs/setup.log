@@ -1,0 +1,4 @@
+Using Python 3.13.11 environment at: venv-oq
+mlx 0.32.5 omlx 0.8.5 default device Device(gpu, 0) cuda True metal False
+cuda_kernel True HAS_MLX True
+SETUP_OQ_OK

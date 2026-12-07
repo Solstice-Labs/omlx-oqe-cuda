@@ -1,0 +1,13 @@
+omlx.scheduler: ChunkedKVCache patch: methods already present upstream, skipped: size
+[oqe_cuda] installed refine=cuda, lsq_refit=pure-MLX reference, device=Device(gpu, 0)
+omlx 0.8.5 mlx 0.32.5 | device: Device(gpu, 0) | metal: False
+Traceback (most recent call last):
+  File "$WORK/oqcuda/run_oq_cuda.py", line 20, in <module>
+    quantize_oq_streaming(src, out, level, progress_callback=lambda p, x: None, trust_remote_code=True, enhanced=enh,
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        preserve_mtp=True, imatrix_cache_path=(out + ".imatrix.npz") if enh else "", imatrix_num_samples=nsamp, imatrix_seq_length=seql)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$WORK/oqcuda/venv-oq/lib/python3.13/site-packages/omlx/oq.py", line 7498, in quantize_oq_streaming
+    raise ValueError(f"Output directory already exists: {output_path}")
+ValueError: Output directory already exists: out/tiny4moe-oQ4e-cuda
+FAILED

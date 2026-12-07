@@ -1,0 +1,14 @@
+tensors 572 572 same names True
+identical tensors 392, different 180
+  language_model.model.layers.0.mlp.switch_mlp.down_proj.weight [U32]: 5.164% bytes differ
+  language_model.model.layers.1.mlp.switch_mlp.down_proj.weight [U32]: 4.633% bytes differ
+  language_model.model.layers.2.mlp.switch_mlp.down_proj.weight [U32]: 3.930% bytes differ
+  language_model.model.layers.2.mlp.shared_expert_gate.weight [U32]: 3.906% bytes differ
+  language_model.model.layers.3.mlp.switch_mlp.down_proj.weight [U32]: 3.771% bytes differ
+  language_model.model.layers.4.mlp.switch_mlp.down_proj.weight [U32]: 3.401% bytes differ
+  language_model.model.layers.4.mlp.shared_expert_gate.weight [U32]: 3.125% bytes differ
+  language_model.model.layers.5.mlp.switch_mlp.down_proj.weight [U32]: 2.996% bytes differ
+  language_model.model.layers.6.mlp.switch_mlp.down_proj.weight [U32]: 2.914% bytes differ
+  language_model.model.layers.7.mlp.switch_mlp.down_proj.weight [U32]: 2.750% bytes differ
+  language_model.model.layers.5.mlp_hyper_connection.block_inject_weight.weight [U32]: 2.148% bytes differ
+  language_model.model.layers.6.attn_hyper_connection.block_inject_weight.weight [U32]: 1.904% bytes differ

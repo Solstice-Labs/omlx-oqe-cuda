@@ -1,0 +1,14 @@
+tensors 572 572 same names True
+identical tensors 242, different 330
+  language_model.model.layers.4.mlp.switch_mlp.down_proj.scales [BF16]: 51.501% bytes differ
+  language_model.model.layers.2.mlp.switch_mlp.down_proj.scales [BF16]: 51.477% bytes differ
+  language_model.model.layers.1.mlp.switch_mlp.down_proj.scales [BF16]: 51.465% bytes differ
+  language_model.model.layers.5.mlp.switch_mlp.down_proj.scales [BF16]: 51.404% bytes differ
+  language_model.model.layers.3.mlp.switch_mlp.down_proj.scales [BF16]: 50.916% bytes differ
+  language_model.model.layers.1.mlp.switch_mlp.down_proj.biases [BF16]: 50.745% bytes differ
+  language_model.model.layers.0.mlp.switch_mlp.down_proj.scales [BF16]: 50.598% bytes differ
+  language_model.model.layers.4.mlp.switch_mlp.down_proj.biases [BF16]: 50.317% bytes differ
+  mtp.layers.0.mlp.switch_mlp.down_proj.scales [BF16]: 50.269% bytes differ
+  language_model.model.layers.6.mlp.switch_mlp.down_proj.scales [BF16]: 50.134% bytes differ
+  language_model.model.layers.7.mlp.switch_mlp.down_proj.scales [BF16]: 49.988% bytes differ
+  language_model.model.layers.2.mlp.switch_mlp.down_proj.biases [BF16]: 49.817% bytes differ

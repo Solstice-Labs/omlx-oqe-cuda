@@ -1,0 +1,9 @@
+omlx-oqe-cuda
+Copyright 2026 Solstice Labs
+
+This repository includes a CUDA transcription of the oQe code-refine
+kernel body (`_CODE_REFINE_SOURCE` in omlx.oq) from oMLX
+(https://github.com/jundot/omlx), copyright the oMLX authors.
+
+oMLX is licensed under the Apache License, Version 2.0.
+A copy of the license is in the LICENSE file in this repository.

@@ -1,0 +1,99 @@
+omlx.scheduler: ChunkedKVCache patch: methods already present upstream, skipped: size
+[oqe_cuda] installed refine=cuda, lsq_refit=pure-MLX reference, device=Device(gpu, 0)
+omlx 0.8.5 mlx 0.32.5 | device: Device(gpu, 0) | metal: False
+omlx.oq: oQ4 progress 5.0%: Reading model config
+omlx.oq: oQ4 progress 8.0%: Indexing source weights
+omlx.oq: oQ4 streaming: 274 tensors in 1 shards
+omlx.oq: oQ4 progress 12.0%: Preparing quantization inputs
+omlx.oq: oQ4 progress 13.0%: Preparing oQe imatrix calibration
+omlx.oq: oQe imatrix: collecting 16 samples x 128 tokens from oqe_code_multilingual
+omlx.utils.model_loading: M5 sorted gather_qmm reroute installed (issue #2267)
+omlx.patches.mlx_vlm_qwen4_exp_compat: Qwen4-Exp mlx-vlm compatibility patch applied
+omlx.utils.model_loading: Qwen4-Exp mlx-vlm compatibility patch applied for src/tiny-qwen4moe-fa
+omlx.patches.mlx_lm_mtp.qwen35_model: Qwen3.5/3.6 MTP model patch applied (PR 990)
+omlx.patches.mlx_lm_mtp.nemotron_h_chain: nemotron_h MTP chain patch applied (depth-k drafting, sequential fused verify, replay-free rollback)
+omlx.patches.qwen35_verify_qmm: MTP verify qmm patch applied (rows 2..6 split-K, 7..8 sg8, 9..24 mma)
+omlx.patches.mlx_vlm_qwen4_exp_compat: Qwen4-Exp PLE mode for src/tiny-qwen4moe-fa: mmap
+omlx.patches.mlx_vlm_qwen4_exp_compat: Qwen4-Exp Lightning MTP enabled for src/tiny-qwen4moe-fa (checkpoint layout: mtp.)
+omlx.patches.mlx_vlm_mtp.qwen35_vlm_model: Patched mlx_vlm.models.qwen3_5.Model.sanitize for MTP
+omlx.patches.mlx_vlm_mtp.qwen35_moe_vlm_model: Patched mlx_vlm.models.qwen3_5_moe.Model.sanitize for MTP
+omlx.patches.mlx_vlm_inkling_compat: Inkling mlx-vlm compatibility patch applied
+omlx.patches.mlx_vlm_mtp.qwen35_moe_vlm_runtime: mlx-vlm Qwen3.5-MoE runtime MTP patch applied
+omlx.patches.mlx_vlm_mtp.qwen35_vlm_runtime: mlx-vlm Qwen3.5 (dense) runtime MTP patch applied
+omlx.patches.gemma4_verify_attention: gemma4 small-L verify attention patch applied (kernel + per-token)
+omlx.patches.mlx_vlm_mtp.gemma4_vlm_runtime: mlx-vlm Gemma 4 runtime MTP patch applied
+omlx.patches.mlx_vlm_mtp.inkling_vlm_runtime: mlx-vlm inkling runtime MTP patch applied
+omlx.patches.deepseek_v4: PoolingCache / BatchPoolingCache injected into mlx_lm.models.cache
+omlx.patches.deepseek_v4: PoolingCacheHandler + BatchPoolingCacheHandler registered
+omlx.patches.mlx_vlm_glm5_next_compat: GLM-5.3 mlx-vlm compatibility patch applied
+omlx.patches.mlx_vlm_mtp.glm5_next_vlm_runtime: mlx-vlm GLM-5.3 (glm5_next) runtime MTP patch applied
+mlx_vlm.models.qwen4_exp.qwen4_exp: Skipped Qwen4-Exp exact hybrid projections while Lightning MTP target verification is enabled
+mlx_vlm.models.qwen4_exp.qwen4_exp: Enabled Qwen4-Exp hyper-connection optimizations: 0 exact hybrid projection pairs, 20 compiled decode paths
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+omlx.oq: Built-in calibration: 2679 texts, 3471 KB (oqe_code_multilingual)
+omlx.oq: Calibration: 128 samples x 128 tokens
+omlx.oq: oQe imatrix: adaptive max=128, step=16, micro-batch=16 (available=139.6 GB, model=153.2 MB, remaining=139.5 GB, capture budget=768.0 MB)
+mlx_vlm.models.qwen4_exp.language: Qwen4 PLE depthwise conv kernel disabled: [metal_kernel] No Metal back-end.
+omlx.oq: oQ4 progress 13.6%: oQe imatrix 16/128 samples (micro-batch 16, zero experts 0)
+omlx.oq: oQe imatrix: 16/128 samples, zero experts=0, p05=430.0, expert_coverage=True, sufficient=True
+omlx.oq: oQe imatrix: wrote cache out/tiny4moe-fa-oQ4e-cuda.imatrix.npz (177 entries)
+omlx.oq: oQ4 progress 18.0%: oQe imatrix calibration ready
+omlx.oq: oQ4: measuring layer sensitivity for streaming path
+omlx.patches.mlx_lm_mtp.nemotron_h_chain: nemotron_h MTP chain patch applied (depth-k drafting, sequential fused verify, replay-free rollback)
+omlx.patches.mlx_vlm_qwen4_exp_compat: Qwen4-Exp PLE mode for src/tiny-qwen4moe-fa: mmap
+omlx.patches.mlx_vlm_qwen4_exp_compat: Qwen4-Exp Lightning MTP enabled for src/tiny-qwen4moe-fa (checkpoint layout: mtp.)
+mlx_vlm.models.qwen4_exp.qwen4_exp: Skipped Qwen4-Exp exact hybrid projections while Lightning MTP target verification is enabled
+mlx_vlm.models.qwen4_exp.qwen4_exp: Enabled Qwen4-Exp hyper-connection optimizations: 0 exact hybrid projection pairs, 20 compiled decode paths
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+omlx.oq: Built-in calibration: 600 texts, 726 KB (code_multilingual)
+omlx.oq: Calibration: 128 samples x 256 tokens
+omlx.oq: oQ4: layer sensitivity (descending): L0=0.0284, L3=0.0261, L2=0.0249, L1=0.0248, L4=0.0219, L7=0.0207, L5=0.0199, L6=0.0196
+omlx.oq: oQ4 progress 19.0%: Preparing quantization plan
+omlx.patches.mlx_vlm_qwen4_exp_compat: Qwen4-Exp PLE mode for src/tiny-qwen4moe-fa: mmap
+omlx.patches.mlx_vlm_qwen4_exp_compat: Qwen4-Exp Lightning MTP enabled for src/tiny-qwen4moe-fa (checkpoint layout: mtp.)
+omlx.oq: Using mlx-vlm full sanitize chain for Model (preserves vision weights)
+omlx.oq: oQ4: discovered streaming sanitize plan, 284 output tensors
+omlx.oq: oQ4: sensitivity applied (8 layers)
+omlx.oq:   plan detail: 8bit×99 | routes: non_expert:8bit×99 | top: L0=8b, L1=8b, L2=8b, L3=8b, L4=8b, L5=8b, L6=8b, L7=8b
+omlx.oq:   MTP head planned after the backbone: bits [4, 8]
+omlx.oq: oQ4: quant plan -> 4.58 bpw with 115 boosts
+omlx.oq: oQ4 progress 20.0%: Starting tensor quantization
+omlx.oq: oQ4 progress 20.0%: Quantized 0% of tensor bytes
+omlx.oq: oQ4 progress 50.8%: Quantized 44% of tensor bytes
+omlx.oq: oQ4 progress 81.7%: Quantized 88% of tensor bytes
+omlx.oq: oQ4 progress 81.9%: Quantized 88% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 82.3%: Quantized 89% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 83.0%: Quantized 90% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 83.9%: Quantized 91% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 84.6%: Quantized 92% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 85.2%: Quantized 93% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 85.9%: Quantized 94% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 86.7%: Quantized 95% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 87.4%: Quantized 96% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 88.0%: Quantized 97% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 88.7%: Quantized 98% of tensor bytes; ETA 0:00
+omlx.oq: oQ4 progress 89.5%: Quantized 99% of tensor bytes; ETA 0:00
+omlx.patches.mlx_lm_mtp.nemotron_h_chain: nemotron_h MTP chain patch applied (depth-k drafting, sequential fused verify, replay-free rollback)
+omlx.patches.mlx_vlm_qwen4_exp_compat: Qwen4-Exp PLE mode for src/tiny-qwen4moe-fa: mmap
+omlx.patches.mlx_vlm_qwen4_exp_compat: Qwen4-Exp Lightning MTP enabled for src/tiny-qwen4moe-fa (checkpoint layout: mtp.)
+mlx_vlm.models.qwen4_exp.qwen4_exp: Skipped Qwen4-Exp exact hybrid projections while Lightning MTP target verification is enabled
+mlx_vlm.models.qwen4_exp.qwen4_exp: Enabled Qwen4-Exp hyper-connection optimizations: 0 exact hybrid projection pairs, 20 compiled decode paths
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+omlx.oq: Built-in calibration: 2679 texts, 3471 KB (oqe_code_multilingual)
+omlx.oq: Calibration: 176 samples x 512 tokens
+omlx.oq: oQe refine calibration: 240 samples x 512 tokens
+omlx.oq: oQ4 progress 90.2%: oQe code refinement, layer 1/8
+omlx.oq: oQ4 progress 90.5%: oQe code refinement, layer 2/8
+omlx.oq: oQ4 progress 90.8%: oQe code refinement, layer 3/8
+omlx.oq: oQ4 progress 91.0%: oQe code refinement, layer 4/8
+omlx.oq: oQ4 progress 91.2%: oQe code refinement, layer 5/8
+omlx.oq: oQ4 progress 91.5%: oQe code refinement, layer 6/8
+omlx.oq: oQ4 progress 91.8%: oQe code refinement, layer 7/8
+omlx.oq: oQ4 progress 92.0%: oQe code refinement, layer 8/8
+omlx.oq: oQe refine: 122 tensors refined (0 kept), Hessian error -1.6% in 22s
+omlx.oq: oQ4 progress 92.0%: Writing model metadata
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+omlx.oq: Added eos_token_id from generation_config: [248046, 248044]
+omlx.oq: oQ4 progress 100.0%: Quantized model saved
+omlx.oq: oQ4 streaming: completed -> out/tiny4moe-fa-oQ4e-cuda (1 shards)
+DONE out/tiny4moe-fa-oQ4e-cuda 46.2 s

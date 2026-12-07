@@ -1,0 +1,17 @@
+direct T=2048 GS=64 bits=3: codes equal 1.000000, rows identical 1.000000, codes moved 0.063, max|delta diff| 0.000e+00, cuda 2.09s numpy 0.01s
+direct T=2048 GS=64 bits=4: codes equal 1.000000, rows identical 1.000000, codes moved 0.072, max|delta diff| 0.000e+00, cuda 1.70s numpy 0.01s
+direct T=2048 GS=64 bits=5: codes equal 1.000000, rows identical 1.000000, codes moved 0.067, max|delta diff| 0.000e+00, cuda 1.59s numpy 0.01s
+direct T=2048 GS=64 bits=8: codes equal 1.000000, rows identical 1.000000, codes moved 0.076, max|delta diff| 0.000e+00, cuda 1.68s numpy 0.01s
+direct T=2048 GS=32 bits=4: codes equal 1.000000, rows identical 1.000000, codes moved 0.057, max|delta diff| 0.000e+00, cuda 1.50s numpy 0.01s
+direct T=512 GS=128 bits=4: codes equal 1.000000, rows identical 1.000000, codes moved 0.068, max|delta diff| 0.000e+00, cuda 1.87s numpy 0.01s
+[oqe_cuda] installed refine=cuda, lsq_refit=pure-MLX reference, device=Device(gpu, 0)
+  host loop cuda bits=3: before 3.029671e+01 after 2.987020e+01 (-1.41%) 2.1s
+[oqe_cuda] installed refine=numpy, lsq_refit=pure-MLX reference, device=Device(gpu, 0)
+  host loop numpy bits=3: before 3.029671e+01 after 2.987020e+01 (-1.41%) 0.6s
+host loop bits=3: packed words equal 1.000000
+[oqe_cuda] installed refine=cuda, lsq_refit=pure-MLX reference, device=Device(gpu, 0)
+  host loop cuda bits=4: before 6.922040e+00 after 6.824923e+00 (-1.40%) 2.0s
+[oqe_cuda] installed refine=numpy, lsq_refit=pure-MLX reference, device=Device(gpu, 0)
+  host loop numpy bits=4: before 6.922040e+00 after 6.824923e+00 (-1.40%) 0.6s
+host loop bits=4: packed words equal 1.000000
+TEST_REFINE_DONE

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv-oq/
+omlx-v0.8.5/
+omlx-*/
+out/
+src/
+wikitext2_test.txt
+*.imatrix.npz
+.cache/
