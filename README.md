@@ -1,5 +1,5 @@
 # omlx-oqe-cuda
-##DISCLAIMER : WIP still, PRs, issues and discussions welcome
+## DISCLAIMER : WIP still, PRs, issues and discussions welcome
 Runtime wrapper that runs current oMLX oQe on NVIDIA GPUs (Linux) without editing oMLX's source.
 
 `install("cuda")` routes:
